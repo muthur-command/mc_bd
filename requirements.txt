@@ -80,7 +80,7 @@ coverage==7.13.5
     # via pytest-cov
 cryptography==50.0.0
     # via muthur-command-backend
-dnspython==2.8.0
+dnspython==2.9.2
     # via email-validator
 dulwich==1.2.9
     # via muthur-command-backend
